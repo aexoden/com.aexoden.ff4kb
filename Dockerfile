@@ -2,7 +2,7 @@
 # Build the rosa binary
 #
 
-FROM debian:trixie-slim@sha256:62bd423aeee912639ca8ee681c2b762cb3e25137e0a92b20be455898a9f034ad AS rosa-builder
+FROM debian:trixie-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747 AS rosa-builder
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     ca-certificates \
